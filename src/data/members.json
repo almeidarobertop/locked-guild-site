@@ -431,7 +431,7 @@
     "levelGain": 0,
     "snapshotDate": "2026-11-28",
     "snapshotAt": "2026-11-28T10:43:32.820Z",
-    "status": "online",
+    "status": "offline",
     "skillHighlights": {
       "magic": {
         "rank": 170,
@@ -492,7 +492,7 @@
     "levelGain": 1,
     "snapshotDate": "2026-11-28",
     "snapshotAt": "2026-11-28T10:43:32.820Z",
-    "status": "online",
+    "status": "offline",
     "skillHighlights": {
       "sword": {
         "rank": 110,

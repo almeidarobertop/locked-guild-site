@@ -6,14 +6,14 @@
     "level": 475,
     "previousLevel": 475,
     "baselineLevel": 475,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {
       "magic": {
-        "rank": 111,
+        "rank": 112,
         "value": 116,
         "label": "Magic Level"
       }
@@ -21,7 +21,7 @@
     "primaryHighscore": {
       "category": "magic",
       "label": "Magic Level",
-      "rank": 111,
+      "rank": 112,
       "value": 116
     },
     "primarySkillTrend": "none",
@@ -34,10 +34,10 @@
     "level": 1063,
     "previousLevel": 1063,
     "baselineLevel": 1063,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {
       "sword": {
@@ -62,10 +62,10 @@
     "level": 1034,
     "previousLevel": 1034,
     "baselineLevel": 1034,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {
       "club": {
@@ -90,14 +90,14 @@
     "level": 789,
     "previousLevel": 789,
     "baselineLevel": 789,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {
       "magic": {
-        "rank": 96,
+        "rank": 97,
         "value": 117,
         "label": "Magic Level"
       }
@@ -105,7 +105,7 @@
     "primaryHighscore": {
       "category": "magic",
       "label": "Magic Level",
-      "rank": 96,
+      "rank": 97,
       "value": 117
     },
     "primarySkillTrend": "none",
@@ -118,14 +118,14 @@
     "level": 787,
     "previousLevel": 787,
     "baselineLevel": 787,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {
       "distance": {
-        "rank": 62,
+        "rank": 63,
         "value": 125,
         "label": "Distance Fighting"
       }
@@ -133,7 +133,7 @@
     "primaryHighscore": {
       "category": "distance",
       "label": "Distance Fighting",
-      "rank": 62,
+      "rank": 63,
       "value": 125
     },
     "primarySkillTrend": "none",
@@ -146,10 +146,10 @@
     "level": 958,
     "previousLevel": 958,
     "baselineLevel": 958,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {
       "sword": {
@@ -174,14 +174,14 @@
     "level": 182,
     "previousLevel": 182,
     "baselineLevel": 182,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {
       "distance": {
-        "rank": 338,
+        "rank": 339,
         "value": 118,
         "label": "Distance Fighting"
       }
@@ -189,7 +189,7 @@
     "primaryHighscore": {
       "category": "distance",
       "label": "Distance Fighting",
-      "rank": 338,
+      "rank": 339,
       "value": 118
     },
     "primarySkillTrend": "none",
@@ -202,10 +202,10 @@
     "level": 1410,
     "previousLevel": 1410,
     "baselineLevel": 1410,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {
       "distance": {
@@ -230,10 +230,10 @@
     "level": 166,
     "previousLevel": 166,
     "baselineLevel": 166,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {},
     "primaryHighscore": null,
@@ -247,10 +247,10 @@
     "level": 90,
     "previousLevel": 90,
     "baselineLevel": 90,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {},
     "primaryHighscore": null,
@@ -264,14 +264,14 @@
     "level": 156,
     "previousLevel": 156,
     "baselineLevel": 156,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {
       "sword": {
-        "rank": 620,
+        "rank": 619,
         "value": 105,
         "label": "Sword Fighting"
       }
@@ -279,7 +279,7 @@
     "primaryHighscore": {
       "category": "sword",
       "label": "Sword Fighting",
-      "rank": 620,
+      "rank": 619,
       "value": 105
     },
     "primarySkillTrend": "none",
@@ -292,10 +292,10 @@
     "level": 95,
     "previousLevel": 95,
     "baselineLevel": 95,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {},
     "primaryHighscore": null,
@@ -309,10 +309,10 @@
     "level": 130,
     "previousLevel": 130,
     "baselineLevel": 130,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {},
     "primaryHighscore": null,
@@ -326,14 +326,14 @@
     "level": 286,
     "previousLevel": 286,
     "baselineLevel": 286,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {
       "magic": {
-        "rank": 901,
+        "rank": 898,
         "value": 90,
         "label": "Magic Level"
       }
@@ -341,7 +341,7 @@
     "primaryHighscore": {
       "category": "magic",
       "label": "Magic Level",
-      "rank": 901,
+      "rank": 898,
       "value": 90
     },
     "primarySkillTrend": "none",
@@ -354,10 +354,10 @@
     "level": 30,
     "previousLevel": 30,
     "baselineLevel": 30,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {},
     "primaryHighscore": null,
@@ -369,16 +369,16 @@
     "rank": "Apex Guardian",
     "vocation": "Royal Paladin",
     "level": 775,
-    "previousLevel": 774,
-    "baselineLevel": 774,
-    "baselineDate": "2026-11-27",
-    "levelGain": 1,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "previousLevel": 775,
+    "baselineLevel": 775,
+    "baselineDate": "2026-11-28",
+    "levelGain": 0,
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {
       "distance": {
-        "rank": 110,
+        "rank": 111,
         "value": 123,
         "label": "Distance Fighting"
       }
@@ -386,7 +386,7 @@
     "primaryHighscore": {
       "category": "distance",
       "label": "Distance Fighting",
-      "rank": 110,
+      "rank": 111,
       "value": 123
     },
     "primarySkillTrend": "none",
@@ -399,14 +399,14 @@
     "level": 749,
     "previousLevel": 749,
     "baselineLevel": 749,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {
       "distance": {
-        "rank": 85,
+        "rank": 86,
         "value": 124,
         "label": "Distance Fighting"
       }
@@ -414,7 +414,7 @@
     "primaryHighscore": {
       "category": "distance",
       "label": "Distance Fighting",
-      "rank": 85,
+      "rank": 86,
       "value": 124
     },
     "primarySkillTrend": "none",
@@ -424,17 +424,17 @@
     "name": "Feeeuuuuuu",
     "rank": "Apex Guardian",
     "vocation": "Master Sorcerer",
-    "level": 772,
+    "level": 773,
     "previousLevel": 772,
     "baselineLevel": 772,
-    "baselineDate": "2026-11-27",
-    "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "baselineDate": "2026-11-28",
+    "levelGain": 1,
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {
       "magic": {
-        "rank": 170,
+        "rank": 171,
         "value": 112,
         "label": "Magic Level"
       }
@@ -442,7 +442,7 @@
     "primaryHighscore": {
       "category": "magic",
       "label": "Magic Level",
-      "rank": 170,
+      "rank": 171,
       "value": 112
     },
     "primarySkillTrend": "none",
@@ -455,10 +455,10 @@
     "level": 894,
     "previousLevel": 894,
     "baselineLevel": 894,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {
       "sword": {
@@ -467,7 +467,7 @@
         "label": "Sword Fighting"
       },
       "club": {
-        "rank": 920,
+        "rank": 919,
         "value": 99,
         "label": "Club Fighting"
       }
@@ -485,17 +485,17 @@
     "name": "Lord Marcelinho",
     "rank": "Apex Guardian",
     "vocation": "Elite Knight",
-    "level": 644,
-    "previousLevel": 643,
-    "baselineLevel": 643,
-    "baselineDate": "2026-11-27",
-    "levelGain": 1,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "level": 646,
+    "previousLevel": 644,
+    "baselineLevel": 644,
+    "baselineDate": "2026-11-28",
+    "levelGain": 2,
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {
       "sword": {
-        "rank": 110,
+        "rank": 109,
         "value": 118,
         "label": "Sword Fighting"
       }
@@ -503,7 +503,7 @@
     "primaryHighscore": {
       "category": "sword",
       "label": "Sword Fighting",
-      "rank": 110,
+      "rank": 109,
       "value": 118
     },
     "primarySkillTrend": "none",
@@ -514,12 +514,12 @@
     "rank": "Apex Guardian",
     "vocation": "Master Sorcerer",
     "level": 905,
-    "previousLevel": 904,
-    "baselineLevel": 904,
-    "baselineDate": "2026-11-27",
-    "levelGain": 1,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "previousLevel": 905,
+    "baselineLevel": 905,
+    "baselineDate": "2026-11-28",
+    "levelGain": 0,
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {
       "magic": {
@@ -541,13 +541,13 @@
     "name": "Sir Alonta",
     "rank": "Apex Guardian",
     "vocation": "Elite Knight",
-    "level": 860,
-    "previousLevel": 859,
-    "baselineLevel": 859,
-    "baselineDate": "2026-11-27",
-    "levelGain": 1,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "level": 859,
+    "previousLevel": 860,
+    "baselineLevel": 860,
+    "baselineDate": "2026-11-28",
+    "levelGain": 0,
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {
       "axe": {
@@ -575,16 +575,16 @@
     "rank": "Apex Guardian",
     "vocation": "Elder Druid",
     "level": 994,
-    "previousLevel": 995,
-    "baselineLevel": 995,
-    "baselineDate": "2026-11-27",
+    "previousLevel": 994,
+    "baselineLevel": 994,
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {
       "magic": {
-        "rank": 96,
+        "rank": 97,
         "value": 117,
         "label": "Magic Level"
       }
@@ -592,7 +592,7 @@
     "primaryHighscore": {
       "category": "magic",
       "label": "Magic Level",
-      "rank": 96,
+      "rank": 97,
       "value": 117
     },
     "primarySkillTrend": "none",
@@ -603,16 +603,16 @@
     "rank": "Apex Guardian",
     "vocation": "Elite Knight",
     "level": 785,
-    "previousLevel": 784,
-    "baselineLevel": 784,
-    "baselineDate": "2026-11-27",
-    "levelGain": 1,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "previousLevel": 785,
+    "baselineLevel": 785,
+    "baselineDate": "2026-11-28",
+    "levelGain": 0,
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {
       "axe": {
-        "rank": 93,
+        "rank": 92,
         "value": 115,
         "label": "Axe Fighting"
       }
@@ -620,7 +620,7 @@
     "primaryHighscore": {
       "category": "axe",
       "label": "Axe Fighting",
-      "rank": 93,
+      "rank": 92,
       "value": 115
     },
     "primarySkillTrend": "none",
@@ -633,10 +633,10 @@
     "level": 204,
     "previousLevel": 204,
     "baselineLevel": 204,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {
       "magic": {
@@ -661,14 +661,14 @@
     "level": 201,
     "previousLevel": 201,
     "baselineLevel": 201,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {
       "distance": {
-        "rank": 576,
+        "rank": 578,
         "value": 115,
         "label": "Distance Fighting"
       }
@@ -676,7 +676,7 @@
     "primaryHighscore": {
       "category": "distance",
       "label": "Distance Fighting",
-      "rank": 576,
+      "rank": 578,
       "value": 115
     },
     "primarySkillTrend": "none",
@@ -689,14 +689,14 @@
     "level": 505,
     "previousLevel": 505,
     "baselineLevel": 505,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {
       "magic": {
-        "rank": 357,
+        "rank": 358,
         "value": 102,
         "label": "Magic Level"
       }
@@ -704,7 +704,7 @@
     "primaryHighscore": {
       "category": "magic",
       "label": "Magic Level",
-      "rank": 357,
+      "rank": 358,
       "value": 102
     },
     "primarySkillTrend": "none",
@@ -717,14 +717,14 @@
     "level": 514,
     "previousLevel": 514,
     "baselineLevel": 514,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {
       "distance": {
-        "rank": 338,
+        "rank": 339,
         "value": 118,
         "label": "Distance Fighting"
       }
@@ -732,7 +732,7 @@
     "primaryHighscore": {
       "category": "distance",
       "label": "Distance Fighting",
-      "rank": 338,
+      "rank": 339,
       "value": 118
     },
     "primarySkillTrend": "none",
@@ -745,10 +745,10 @@
     "level": 486,
     "previousLevel": 486,
     "baselineLevel": 486,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {},
     "primaryHighscore": null,
@@ -759,17 +759,17 @@
     "name": "Dike Fibrado",
     "rank": "Primal Summoner",
     "vocation": "Elite Knight",
-    "level": 324,
-    "previousLevel": 323,
-    "baselineLevel": 323,
-    "baselineDate": "2026-11-27",
+    "level": 325,
+    "previousLevel": 324,
+    "baselineLevel": 324,
+    "baselineDate": "2026-11-28",
     "levelGain": 1,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {
       "axe": {
-        "rank": 232,
+        "rank": 230,
         "value": 110,
         "label": "Axe Fighting"
       }
@@ -777,7 +777,7 @@
     "primaryHighscore": {
       "category": "axe",
       "label": "Axe Fighting",
-      "rank": 232,
+      "rank": 230,
       "value": 110
     },
     "primarySkillTrend": "none",
@@ -790,14 +790,14 @@
     "level": 208,
     "previousLevel": 208,
     "baselineLevel": 208,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {
       "distance": {
-        "rank": 891,
+        "rank": 894,
         "value": 112,
         "label": "Distance Fighting"
       }
@@ -805,7 +805,7 @@
     "primaryHighscore": {
       "category": "distance",
       "label": "Distance Fighting",
-      "rank": 891,
+      "rank": 894,
       "value": 112
     },
     "primarySkillTrend": "none",
@@ -818,14 +818,14 @@
     "level": 538,
     "previousLevel": 538,
     "baselineLevel": 538,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {
       "magic": {
-        "rank": 335,
+        "rank": 336,
         "value": 103,
         "label": "Magic Level"
       }
@@ -833,7 +833,7 @@
     "primaryHighscore": {
       "category": "magic",
       "label": "Magic Level",
-      "rank": 335,
+      "rank": 336,
       "value": 103
     },
     "primarySkillTrend": "none",
@@ -846,10 +846,10 @@
     "level": 238,
     "previousLevel": 238,
     "baselineLevel": 238,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {},
     "primaryHighscore": null,
@@ -860,17 +860,17 @@
     "name": "New Beast",
     "rank": "Primal Summoner",
     "vocation": "Elite Knight",
-    "level": 310,
+    "level": 311,
     "previousLevel": 310,
     "baselineLevel": 310,
-    "baselineDate": "2026-11-27",
-    "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "baselineDate": "2026-11-28",
+    "levelGain": 1,
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {
       "axe": {
-        "rank": 93,
+        "rank": 92,
         "value": 115,
         "label": "Axe Fighting"
       }
@@ -878,7 +878,7 @@
     "primaryHighscore": {
       "category": "axe",
       "label": "Axe Fighting",
-      "rank": 93,
+      "rank": 92,
       "value": 115
     },
     "primarySkillTrend": "none",
@@ -891,14 +891,14 @@
     "level": 435,
     "previousLevel": 435,
     "baselineLevel": 435,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {
       "distance": {
-        "rank": 663,
+        "rank": 664,
         "value": 114,
         "label": "Distance Fighting"
       }
@@ -906,7 +906,7 @@
     "primaryHighscore": {
       "category": "distance",
       "label": "Distance Fighting",
-      "rank": 663,
+      "rank": 664,
       "value": 114
     },
     "primarySkillTrend": "none",
@@ -919,10 +919,10 @@
     "level": 238,
     "previousLevel": 238,
     "baselineLevel": 238,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {},
     "primaryHighscore": null,
@@ -936,14 +936,14 @@
     "level": 411,
     "previousLevel": 411,
     "baselineLevel": 411,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {
       "axe": {
-        "rank": 191,
+        "rank": 189,
         "value": 111,
         "label": "Axe Fighting"
       }
@@ -951,7 +951,7 @@
     "primaryHighscore": {
       "category": "axe",
       "label": "Axe Fighting",
-      "rank": 191,
+      "rank": 189,
       "value": 111
     },
     "primarySkillTrend": "none",
@@ -964,14 +964,14 @@
     "level": 452,
     "previousLevel": 452,
     "baselineLevel": 452,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {
       "magic": {
-        "rank": 357,
+        "rank": 358,
         "value": 102,
         "label": "Magic Level"
       }
@@ -979,7 +979,7 @@
     "primaryHighscore": {
       "category": "magic",
       "label": "Magic Level",
-      "rank": 357,
+      "rank": 358,
       "value": 102
     },
     "primarySkillTrend": "none",
@@ -992,10 +992,10 @@
     "level": 308,
     "previousLevel": 308,
     "baselineLevel": 308,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {
       "fist": {
@@ -1020,10 +1020,10 @@
     "level": 143,
     "previousLevel": 143,
     "baselineLevel": 143,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {},
     "primaryHighscore": null,
@@ -1037,10 +1037,10 @@
     "level": 52,
     "previousLevel": 52,
     "baselineLevel": 52,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {},
     "primaryHighscore": null,
@@ -1054,10 +1054,10 @@
     "level": 69,
     "previousLevel": 69,
     "baselineLevel": 69,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {},
     "primaryHighscore": null,
@@ -1071,14 +1071,14 @@
     "level": 175,
     "previousLevel": 175,
     "baselineLevel": 175,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {
       "sword": {
-        "rank": 840,
+        "rank": 839,
         "value": 102,
         "label": "Sword Fighting"
       }
@@ -1086,7 +1086,7 @@
     "primaryHighscore": {
       "category": "sword",
       "label": "Sword Fighting",
-      "rank": 840,
+      "rank": 839,
       "value": 102
     },
     "primarySkillTrend": "none",
@@ -1099,10 +1099,10 @@
     "level": 8,
     "previousLevel": 8,
     "baselineLevel": 8,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {},
     "primaryHighscore": null,
@@ -1116,14 +1116,14 @@
     "level": 150,
     "previousLevel": 150,
     "baselineLevel": 150,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {
       "distance": {
-        "rank": 663,
+        "rank": 664,
         "value": 114,
         "label": "Distance Fighting"
       }
@@ -1131,7 +1131,7 @@
     "primaryHighscore": {
       "category": "distance",
       "label": "Distance Fighting",
-      "rank": 663,
+      "rank": 664,
       "value": 114
     },
     "primarySkillTrend": "none",
@@ -1144,14 +1144,14 @@
     "level": 8,
     "previousLevel": 8,
     "baselineLevel": 8,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {
       "fist": {
-        "rank": 969,
+        "rank": 972,
         "value": 85,
         "label": "Fist Fighting"
       }
@@ -1159,7 +1159,7 @@
     "primaryHighscore": {
       "category": "fist",
       "label": "Fist Fighting",
-      "rank": 969,
+      "rank": 972,
       "value": 85
     },
     "primarySkillTrend": "none",
@@ -1172,10 +1172,10 @@
     "level": 18,
     "previousLevel": 18,
     "baselineLevel": 18,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {},
     "primaryHighscore": null,
@@ -1189,10 +1189,10 @@
     "level": 2,
     "previousLevel": 2,
     "baselineLevel": 2,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {},
     "primaryHighscore": null,
@@ -1206,14 +1206,14 @@
     "level": 89,
     "previousLevel": 89,
     "baselineLevel": 89,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {
       "fist": {
-        "rank": 380,
+        "rank": 381,
         "value": 100,
         "label": "Fist Fighting"
       }
@@ -1221,7 +1221,7 @@
     "primaryHighscore": {
       "category": "fist",
       "label": "Fist Fighting",
-      "rank": 380,
+      "rank": 381,
       "value": 100
     },
     "primarySkillTrend": "none",
@@ -1234,10 +1234,10 @@
     "level": 158,
     "previousLevel": 158,
     "baselineLevel": 158,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {},
     "primaryHighscore": null,
@@ -1251,14 +1251,14 @@
     "level": 61,
     "previousLevel": 61,
     "baselineLevel": 61,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {
       "club": {
-        "rank": 805,
+        "rank": 804,
         "value": 100,
         "label": "Club Fighting"
       }
@@ -1266,7 +1266,7 @@
     "primaryHighscore": {
       "category": "club",
       "label": "Club Fighting",
-      "rank": 805,
+      "rank": 804,
       "value": 100
     },
     "primarySkillTrend": "none",
@@ -1279,10 +1279,10 @@
     "level": 102,
     "previousLevel": 102,
     "baselineLevel": 102,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {},
     "primaryHighscore": null,
@@ -1296,10 +1296,10 @@
     "level": 82,
     "previousLevel": 82,
     "baselineLevel": 82,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {
       "club": {
@@ -1324,14 +1324,14 @@
     "level": 171,
     "previousLevel": 171,
     "baselineLevel": 171,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {
       "distance": {
-        "rank": 338,
+        "rank": 339,
         "value": 118,
         "label": "Distance Fighting"
       }
@@ -1339,7 +1339,7 @@
     "primaryHighscore": {
       "category": "distance",
       "label": "Distance Fighting",
-      "rank": 338,
+      "rank": 339,
       "value": 118
     },
     "primarySkillTrend": "none",
@@ -1352,14 +1352,14 @@
     "level": 59,
     "previousLevel": 59,
     "baselineLevel": 59,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {
       "axe": {
-        "rank": 171,
+        "rank": 169,
         "value": 112,
         "label": "Axe Fighting"
       }
@@ -1367,7 +1367,7 @@
     "primaryHighscore": {
       "category": "axe",
       "label": "Axe Fighting",
-      "rank": 171,
+      "rank": 169,
       "value": 112
     },
     "primarySkillTrend": "none",
@@ -1380,10 +1380,10 @@
     "level": 130,
     "previousLevel": 130,
     "baselineLevel": 130,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {},
     "primaryHighscore": null,
@@ -1397,10 +1397,10 @@
     "level": 8,
     "previousLevel": 8,
     "baselineLevel": 8,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {},
     "primaryHighscore": null,
@@ -1414,10 +1414,10 @@
     "level": 161,
     "previousLevel": 161,
     "baselineLevel": 161,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {},
     "primaryHighscore": null,
@@ -1431,10 +1431,10 @@
     "level": 95,
     "previousLevel": 95,
     "baselineLevel": 95,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {},
     "primaryHighscore": null,
@@ -1448,14 +1448,14 @@
     "level": 109,
     "previousLevel": 109,
     "baselineLevel": 109,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {
       "magic": {
-        "rank": 901,
+        "rank": 898,
         "value": 90,
         "label": "Magic Level"
       }
@@ -1463,7 +1463,7 @@
     "primaryHighscore": {
       "category": "magic",
       "label": "Magic Level",
-      "rank": 901,
+      "rank": 898,
       "value": 90
     },
     "primarySkillTrend": "none",
@@ -1476,10 +1476,10 @@
     "level": 91,
     "previousLevel": 91,
     "baselineLevel": 91,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {},
     "primaryHighscore": null,
@@ -1493,14 +1493,14 @@
     "level": 159,
     "previousLevel": 159,
     "baselineLevel": 159,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {
       "sword": {
-        "rank": 377,
+        "rank": 376,
         "value": 109,
         "label": "Sword Fighting"
       }
@@ -1508,7 +1508,7 @@
     "primaryHighscore": {
       "category": "sword",
       "label": "Sword Fighting",
-      "rank": 377,
+      "rank": 376,
       "value": 109
     },
     "primarySkillTrend": "none",
@@ -1521,10 +1521,10 @@
     "level": 71,
     "previousLevel": 71,
     "baselineLevel": 71,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {},
     "primaryHighscore": null,
@@ -1538,10 +1538,10 @@
     "level": 188,
     "previousLevel": 188,
     "baselineLevel": 188,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {},
     "primaryHighscore": null,
@@ -1555,10 +1555,10 @@
     "level": 101,
     "previousLevel": 101,
     "baselineLevel": 101,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {},
     "primaryHighscore": null,
@@ -1572,10 +1572,10 @@
     "level": 130,
     "previousLevel": 130,
     "baselineLevel": 130,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {},
     "primaryHighscore": null,
@@ -1589,10 +1589,10 @@
     "level": 52,
     "previousLevel": 52,
     "baselineLevel": 52,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {},
     "primaryHighscore": null,
@@ -1606,10 +1606,10 @@
     "level": 15,
     "previousLevel": 15,
     "baselineLevel": 15,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {},
     "primaryHighscore": null,
@@ -1623,10 +1623,10 @@
     "level": 150,
     "previousLevel": 150,
     "baselineLevel": 150,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {},
     "primaryHighscore": null,
@@ -1640,10 +1640,10 @@
     "level": 74,
     "previousLevel": 74,
     "baselineLevel": 74,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {},
     "primaryHighscore": null,
@@ -1657,14 +1657,14 @@
     "level": 20,
     "previousLevel": 20,
     "baselineLevel": 20,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {
       "fist": {
-        "rank": 969,
+        "rank": 972,
         "value": 85,
         "label": "Fist Fighting"
       }
@@ -1672,7 +1672,7 @@
     "primaryHighscore": {
       "category": "fist",
       "label": "Fist Fighting",
-      "rank": 969,
+      "rank": 972,
       "value": 85
     },
     "primarySkillTrend": "none",
@@ -1685,10 +1685,10 @@
     "level": 146,
     "previousLevel": 146,
     "baselineLevel": 146,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {},
     "primaryHighscore": null,
@@ -1702,10 +1702,10 @@
     "level": 15,
     "previousLevel": 15,
     "baselineLevel": 15,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {},
     "primaryHighscore": null,
@@ -1719,14 +1719,14 @@
     "level": 141,
     "previousLevel": 141,
     "baselineLevel": 141,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {
       "magic": {
-        "rank": 700,
+        "rank": 701,
         "value": 93,
         "label": "Magic Level"
       }
@@ -1734,7 +1734,7 @@
     "primaryHighscore": {
       "category": "magic",
       "label": "Magic Level",
-      "rank": 700,
+      "rank": 701,
       "value": 93
     },
     "primarySkillTrend": "none",
@@ -1747,14 +1747,14 @@
     "level": 107,
     "previousLevel": 107,
     "baselineLevel": 107,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {
       "distance": {
-        "rank": 275,
+        "rank": 277,
         "value": 119,
         "label": "Distance Fighting"
       }
@@ -1762,7 +1762,7 @@
     "primaryHighscore": {
       "category": "distance",
       "label": "Distance Fighting",
-      "rank": 275,
+      "rank": 277,
       "value": 119
     },
     "primarySkillTrend": "none",
@@ -1775,10 +1775,10 @@
     "level": 123,
     "previousLevel": 123,
     "baselineLevel": 123,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {},
     "primaryHighscore": null,
@@ -1792,10 +1792,10 @@
     "level": 54,
     "previousLevel": 54,
     "baselineLevel": 54,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {},
     "primaryHighscore": null,
@@ -1809,10 +1809,10 @@
     "level": 87,
     "previousLevel": 87,
     "baselineLevel": 87,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {},
     "primaryHighscore": null,
@@ -1826,14 +1826,14 @@
     "level": 166,
     "previousLevel": 166,
     "baselineLevel": 166,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {
       "axe": {
-        "rank": 110,
+        "rank": 109,
         "value": 114,
         "label": "Axe Fighting"
       }
@@ -1841,7 +1841,7 @@
     "primaryHighscore": {
       "category": "axe",
       "label": "Axe Fighting",
-      "rank": 110,
+      "rank": 109,
       "value": 114
     },
     "primarySkillTrend": "none",
@@ -1854,10 +1854,10 @@
     "level": 35,
     "previousLevel": 35,
     "baselineLevel": 35,
-    "baselineDate": "2026-11-27",
+    "baselineDate": "2026-11-28",
     "levelGain": 0,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {},
     "primaryHighscore": null,
@@ -1869,12 +1869,12 @@
     "rank": "Provisional Soul",
     "vocation": "Elite Knight",
     "level": 177,
-    "previousLevel": 174,
-    "baselineLevel": 174,
-    "baselineDate": "2026-11-27",
-    "levelGain": 3,
-    "snapshotDate": "2026-11-28",
-    "snapshotAt": "2026-11-28T10:43:32.820Z",
+    "previousLevel": 177,
+    "baselineLevel": 177,
+    "baselineDate": "2026-11-28",
+    "levelGain": 0,
+    "snapshotDate": "2026-11-29",
+    "snapshotAt": "2026-11-29T10:47:40.383Z",
     "status": "offline",
     "skillHighlights": {
       "club": {

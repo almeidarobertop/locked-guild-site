@@ -375,7 +375,7 @@
     "levelGain": 1,
     "snapshotDate": "2026-11-30",
     "snapshotAt": "2026-11-30T12:01:17.643Z",
-    "status": "online",
+    "status": "offline",
     "skillHighlights": {
       "distance": {
         "rank": 111,
@@ -431,7 +431,7 @@
     "levelGain": 0,
     "snapshotDate": "2026-11-30",
     "snapshotAt": "2026-11-30T12:01:17.643Z",
-    "status": "online",
+    "status": "offline",
     "skillHighlights": {
       "magic": {
         "rank": 170,
@@ -492,7 +492,7 @@
     "levelGain": 0,
     "snapshotDate": "2026-11-30",
     "snapshotAt": "2026-11-30T12:01:17.643Z",
-    "status": "online",
+    "status": "offline",
     "skillHighlights": {
       "sword": {
         "rank": 110,
@@ -786,7 +786,7 @@
   {
     "name": "Lilinha Chickenflymode",
     "rank": "Primal Summoner",
-    "vocation": "Paladin",
+    "vocation": "Royal Paladin",
     "level": 208,
     "previousLevel": 208,
     "baselineLevel": 208,

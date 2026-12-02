@@ -94,7 +94,7 @@
     "levelGain": 0,
     "snapshotDate": "2026-12-01",
     "snapshotAt": "2026-12-01T19:42:44.859Z",
-    "status": "offline",
+    "status": "online",
     "skillHighlights": {
       "sword": {
         "rank": 16,
@@ -122,7 +122,7 @@
     "levelGain": 0,
     "snapshotDate": "2026-12-01",
     "snapshotAt": "2026-12-01T19:42:44.859Z",
-    "status": "offline",
+    "status": "online",
     "skillHighlights": {
       "distance": {
         "rank": 63,
@@ -375,7 +375,7 @@
     "levelGain": 1,
     "snapshotDate": "2026-12-01",
     "snapshotAt": "2026-12-01T19:42:44.859Z",
-    "status": "offline",
+    "status": "online",
     "skillHighlights": {
       "distance": {
         "rank": 112,
@@ -492,7 +492,7 @@
     "levelGain": 2,
     "snapshotDate": "2026-12-01",
     "snapshotAt": "2026-12-01T19:42:44.859Z",
-    "status": "online",
+    "status": "offline",
     "skillHighlights": {
       "sword": {
         "rank": 111,
@@ -609,7 +609,7 @@
     "levelGain": 1,
     "snapshotDate": "2026-12-01",
     "snapshotAt": "2026-12-01T19:42:44.859Z",
-    "status": "online",
+    "status": "offline",
     "skillHighlights": {
       "axe": {
         "rank": 90,
@@ -1067,7 +1067,7 @@
   {
     "name": "Alth Jero",
     "rank": "Rising Sentinel",
-    "vocation": "Elite Knight",
+    "vocation": "Knight",
     "level": 175,
     "previousLevel": 175,
     "baselineLevel": 175,

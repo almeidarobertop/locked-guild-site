@@ -94,7 +94,7 @@
     "levelGain": 1,
     "snapshotDate": "2026-12-02",
     "snapshotAt": "2026-12-03T00:50:27.322Z",
-    "status": "online",
+    "status": "offline",
     "skillHighlights": {
       "sword": {
         "rank": 16,
@@ -375,7 +375,7 @@
     "levelGain": 1,
     "snapshotDate": "2026-12-02",
     "snapshotAt": "2026-12-03T00:50:27.322Z",
-    "status": "online",
+    "status": "offline",
     "skillHighlights": {
       "distance": {
         "rank": 113,
@@ -431,7 +431,7 @@
     "levelGain": 1,
     "snapshotDate": "2026-12-02",
     "snapshotAt": "2026-12-03T00:50:27.322Z",
-    "status": "offline",
+    "status": "online",
     "skillHighlights": {
       "magic": {
         "rank": 171,
@@ -520,7 +520,7 @@
     "levelGain": 0,
     "snapshotDate": "2026-12-02",
     "snapshotAt": "2026-12-03T00:50:27.322Z",
-    "status": "online",
+    "status": "offline",
     "skillHighlights": {
       "magic": {
         "rank": 71,
@@ -548,7 +548,7 @@
     "levelGain": 1,
     "snapshotDate": "2026-12-02",
     "snapshotAt": "2026-12-03T00:50:27.322Z",
-    "status": "online",
+    "status": "offline",
     "skillHighlights": {
       "axe": {
         "rank": 10,
@@ -581,7 +581,7 @@
     "levelGain": 0,
     "snapshotDate": "2026-12-02",
     "snapshotAt": "2026-12-03T00:50:27.322Z",
-    "status": "online",
+    "status": "offline",
     "skillHighlights": {
       "magic": {
         "rank": 97,
@@ -594,34 +594,6 @@
       "label": "Magic Level",
       "rank": 97,
       "value": 117
-    },
-    "primarySkillTrend": "none",
-    "primarySkillTrendDate": null
-  },
-  {
-    "name": "Vellvet Crow",
-    "rank": "Apex Guardian",
-    "vocation": "Elite Knight",
-    "level": 789,
-    "previousLevel": 788,
-    "baselineLevel": 788,
-    "baselineDate": "2026-12-01",
-    "levelGain": 1,
-    "snapshotDate": "2026-12-02",
-    "snapshotAt": "2026-12-03T00:50:27.322Z",
-    "status": "offline",
-    "skillHighlights": {
-      "axe": {
-        "rank": 90,
-        "value": 115,
-        "label": "Axe Fighting"
-      }
-    },
-    "primaryHighscore": {
-      "category": "axe",
-      "label": "Axe Fighting",
-      "rank": 90,
-      "value": 115
     },
     "primarySkillTrend": "none",
     "primarySkillTrendDate": null
@@ -895,7 +867,7 @@
     "levelGain": 0,
     "snapshotDate": "2026-12-02",
     "snapshotAt": "2026-12-03T00:50:27.322Z",
-    "status": "online",
+    "status": "offline",
     "skillHighlights": {
       "distance": {
         "rank": 667,

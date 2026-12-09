@@ -94,7 +94,7 @@
     "levelGain": 0,
     "snapshotDate": "2026-12-08",
     "snapshotAt": "2026-12-08T13:32:32.213Z",
-    "status": "offline",
+    "status": "online",
     "skillHighlights": {
       "sword": {
         "rank": 15,
@@ -206,7 +206,7 @@
     "levelGain": 1,
     "snapshotDate": "2026-12-08",
     "snapshotAt": "2026-12-08T13:32:32.213Z",
-    "status": "offline",
+    "status": "online",
     "skillHighlights": {
       "distance": {
         "rank": 12,
@@ -375,7 +375,7 @@
     "levelGain": 2,
     "snapshotDate": "2026-12-08",
     "snapshotAt": "2026-12-08T13:32:32.213Z",
-    "status": "offline",
+    "status": "online",
     "skillHighlights": {
       "distance": {
         "rank": 114,
@@ -520,7 +520,7 @@
     "levelGain": 0,
     "snapshotDate": "2026-12-08",
     "snapshotAt": "2026-12-08T13:32:32.213Z",
-    "status": "offline",
+    "status": "online",
     "skillHighlights": {
       "magic": {
         "rank": 70,
@@ -721,7 +721,7 @@
     "levelGain": 1,
     "snapshotDate": "2026-12-08",
     "snapshotAt": "2026-12-08T13:32:32.213Z",
-    "status": "online",
+    "status": "offline",
     "skillHighlights": {},
     "primaryHighscore": null,
     "primarySkillTrend": "none",
@@ -1791,7 +1791,7 @@
     "levelGain": 0,
     "snapshotDate": "2026-12-08",
     "snapshotAt": "2026-12-08T13:32:32.213Z",
-    "status": "online",
+    "status": "offline",
     "skillHighlights": {
       "axe": {
         "rank": 109,
@@ -1836,7 +1836,7 @@
     "levelGain": 2,
     "snapshotDate": "2026-12-08",
     "snapshotAt": "2026-12-08T13:32:32.213Z",
-    "status": "offline",
+    "status": "online",
     "skillHighlights": {
       "club": {
         "rank": 243,

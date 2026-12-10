@@ -94,7 +94,7 @@
     "levelGain": 1,
     "snapshotDate": "2026-12-09",
     "snapshotAt": "2026-12-09T15:14:28.472Z",
-    "status": "online",
+    "status": "offline",
     "skillHighlights": {
       "sword": {
         "rank": 15,
@@ -1836,7 +1836,7 @@
     "levelGain": 2,
     "snapshotDate": "2026-12-09",
     "snapshotAt": "2026-12-09T15:14:28.472Z",
-    "status": "online",
+    "status": "offline",
     "skillHighlights": {
       "club": {
         "rank": 244,

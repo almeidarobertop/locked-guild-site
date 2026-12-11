@@ -234,7 +234,7 @@
     "levelGain": 0,
     "snapshotDate": "2026-12-10",
     "snapshotAt": "2026-12-10T17:05:46.261Z",
-    "status": "online",
+    "status": "offline",
     "skillHighlights": {},
     "primaryHighscore": null,
     "primarySkillTrend": "none",
@@ -683,6 +683,34 @@
     "primarySkillTrendDate": null
   },
   {
+    "name": "Brinquedo Noplayme",
+    "rank": "Primal Summoner",
+    "vocation": "Elite Knight",
+    "level": 328,
+    "previousLevel": 328,
+    "baselineLevel": 328,
+    "baselineDate": "2026-12-11",
+    "levelGain": 0,
+    "snapshotDate": "2026-12-11",
+    "snapshotAt": "2026-12-11T07:12:45.317Z",
+    "status": "offline",
+    "skillHighlights": {
+      "axe": {
+        "rank": 237,
+        "value": 110,
+        "label": "Axe Fighting"
+      }
+    },
+    "primaryHighscore": {
+      "category": "axe",
+      "label": "Axe Fighting",
+      "rank": 237,
+      "value": 110
+    },
+    "primarySkillTrend": "none",
+    "primarySkillTrendDate": null
+  },
+  {
     "name": "Daveigavt",
     "rank": "Primal Summoner",
     "vocation": "Royal Paladin",
@@ -721,37 +749,9 @@
     "levelGain": 1,
     "snapshotDate": "2026-12-10",
     "snapshotAt": "2026-12-10T17:05:46.261Z",
-    "status": "online",
+    "status": "offline",
     "skillHighlights": {},
     "primaryHighscore": null,
-    "primarySkillTrend": "none",
-    "primarySkillTrendDate": null
-  },
-  {
-    "name": "Dike Fibrado",
-    "rank": "Primal Summoner",
-    "vocation": "Elite Knight",
-    "level": 328,
-    "previousLevel": 328,
-    "baselineLevel": 328,
-    "baselineDate": "2026-12-09",
-    "levelGain": 0,
-    "snapshotDate": "2026-12-10",
-    "snapshotAt": "2026-12-10T17:05:46.261Z",
-    "status": "offline",
-    "skillHighlights": {
-      "axe": {
-        "rank": 236,
-        "value": 110,
-        "label": "Axe Fighting"
-      }
-    },
-    "primaryHighscore": {
-      "category": "axe",
-      "label": "Axe Fighting",
-      "rank": 236,
-      "value": 110
-    },
     "primarySkillTrend": "none",
     "primarySkillTrendDate": null
   },

@@ -206,7 +206,7 @@
     "levelGain": 0,
     "snapshotDate": "2026-12-12",
     "snapshotAt": "2026-12-12T17:08:58.807Z",
-    "status": "online",
+    "status": "offline",
     "skillHighlights": {
       "distance": {
         "rank": 12,
@@ -520,7 +520,7 @@
     "levelGain": 2,
     "snapshotDate": "2026-12-12",
     "snapshotAt": "2026-12-12T17:08:58.807Z",
-    "status": "online",
+    "status": "offline",
     "skillHighlights": {
       "magic": {
         "rank": 71,
@@ -749,7 +749,7 @@
     "levelGain": 0,
     "snapshotDate": "2026-12-12",
     "snapshotAt": "2026-12-12T17:08:58.807Z",
-    "status": "online",
+    "status": "offline",
     "skillHighlights": {},
     "primaryHighscore": null,
     "primarySkillTrend": "none",
@@ -1504,6 +1504,34 @@
     "primarySkillTrendDate": null
   },
   {
+    "name": "Gusu Segura Bronka",
+    "rank": "Rising Sentinel",
+    "vocation": "Elite Knight",
+    "level": 195,
+    "previousLevel": 195,
+    "baselineLevel": 195,
+    "baselineDate": "2026-12-11",
+    "levelGain": 0,
+    "snapshotDate": "2026-12-12",
+    "snapshotAt": "2026-12-12T17:08:58.807Z",
+    "status": "online",
+    "skillHighlights": {
+      "club": {
+        "rank": 244,
+        "value": 110,
+        "label": "Club Fighting"
+      }
+    },
+    "primaryHighscore": {
+      "category": "club",
+      "label": "Club Fighting",
+      "rank": 244,
+      "value": 110
+    },
+    "primarySkillTrend": "none",
+    "primarySkillTrendDate": null
+  },
+  {
     "name": "Heitor Pay",
     "rank": "Rising Sentinel",
     "vocation": "Master Sorcerer",
@@ -1822,34 +1850,6 @@
     "status": "offline",
     "skillHighlights": {},
     "primaryHighscore": null,
-    "primarySkillTrend": "none",
-    "primarySkillTrendDate": null
-  },
-  {
-    "name": "Gusu Segura Bronka",
-    "rank": "Provisional Soul",
-    "vocation": "Elite Knight",
-    "level": 195,
-    "previousLevel": 195,
-    "baselineLevel": 195,
-    "baselineDate": "2026-12-11",
-    "levelGain": 0,
-    "snapshotDate": "2026-12-12",
-    "snapshotAt": "2026-12-12T17:08:58.807Z",
-    "status": "offline",
-    "skillHighlights": {
-      "club": {
-        "rank": 244,
-        "value": 110,
-        "label": "Club Fighting"
-      }
-    },
-    "primaryHighscore": {
-      "category": "club",
-      "label": "Club Fighting",
-      "rank": 244,
-      "value": 110
-    },
     "primarySkillTrend": "none",
     "primarySkillTrendDate": null
   },

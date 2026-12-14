@@ -375,7 +375,7 @@
     "levelGain": 0,
     "snapshotDate": "2026-12-13",
     "snapshotAt": "2026-12-13T16:24:25.931Z",
-    "status": "online",
+    "status": "offline",
     "skillHighlights": {
       "distance": {
         "rank": 114,
@@ -520,7 +520,7 @@
     "levelGain": 0,
     "snapshotDate": "2026-12-13",
     "snapshotAt": "2026-12-13T16:24:25.931Z",
-    "status": "online",
+    "status": "offline",
     "skillHighlights": {
       "magic": {
         "rank": 71,

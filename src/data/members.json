@@ -206,7 +206,7 @@
     "levelGain": 1,
     "snapshotDate": "2026-12-14",
     "snapshotAt": "2026-12-14T17:49:48.310Z",
-    "status": "online",
+    "status": "offline",
     "skillHighlights": {
       "distance": {
         "rank": 12,
@@ -431,7 +431,7 @@
     "levelGain": 1,
     "snapshotDate": "2026-12-14",
     "snapshotAt": "2026-12-14T17:49:48.310Z",
-    "status": "online",
+    "status": "offline",
     "skillHighlights": {
       "magic": {
         "rank": 167,
@@ -548,7 +548,7 @@
     "levelGain": 1,
     "snapshotDate": "2026-12-14",
     "snapshotAt": "2026-12-14T17:49:48.310Z",
-    "status": "online",
+    "status": "offline",
     "skillHighlights": {
       "axe": {
         "rank": 10,
@@ -749,7 +749,7 @@
     "levelGain": 3,
     "snapshotDate": "2026-12-14",
     "snapshotAt": "2026-12-14T17:49:48.310Z",
-    "status": "offline",
+    "status": "online",
     "skillHighlights": {},
     "primaryHighscore": null,
     "primarySkillTrend": "none",

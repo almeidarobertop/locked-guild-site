@@ -94,7 +94,7 @@
     "levelGain": 0,
     "snapshotDate": "2026-12-15",
     "snapshotAt": "2026-12-15T21:57:40.328Z",
-    "status": "online",
+    "status": "offline",
     "skillHighlights": {
       "sword": {
         "rank": 15,
@@ -206,7 +206,7 @@
     "levelGain": 0,
     "snapshotDate": "2026-12-15",
     "snapshotAt": "2026-12-15T21:57:40.328Z",
-    "status": "online",
+    "status": "offline",
     "skillHighlights": {
       "distance": {
         "rank": 12,

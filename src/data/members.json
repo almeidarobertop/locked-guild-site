@@ -431,7 +431,7 @@
     "levelGain": 1,
     "snapshotDate": "2026-12-17",
     "snapshotAt": "2026-12-17T08:42:20.569Z",
-    "status": "offline",
+    "status": "online",
     "skillHighlights": {
       "magic": {
         "rank": 167,

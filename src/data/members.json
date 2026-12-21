@@ -94,7 +94,7 @@
     "levelGain": 1,
     "snapshotDate": "2026-12-21",
     "snapshotAt": "2026-12-21T09:23:26.480Z",
-    "status": "offline",
+    "status": "online",
     "skillHighlights": {
       "sword": {
         "rank": 15,
@@ -206,7 +206,7 @@
     "levelGain": 1,
     "snapshotDate": "2026-12-21",
     "snapshotAt": "2026-12-21T09:23:26.480Z",
-    "status": "offline",
+    "status": "online",
     "skillHighlights": {
       "distance": {
         "rank": 12,
@@ -492,7 +492,7 @@
     "levelGain": 1,
     "snapshotDate": "2026-12-21",
     "snapshotAt": "2026-12-21T09:23:26.480Z",
-    "status": "online",
+    "status": "offline",
     "skillHighlights": {
       "sword": {
         "rank": 111,
@@ -520,7 +520,7 @@
     "levelGain": 0,
     "snapshotDate": "2026-12-21",
     "snapshotAt": "2026-12-21T09:23:26.480Z",
-    "status": "offline",
+    "status": "online",
     "skillHighlights": {
       "magic": {
         "rank": 71,
@@ -581,7 +581,7 @@
     "levelGain": 0,
     "snapshotDate": "2026-12-21",
     "snapshotAt": "2026-12-21T09:23:26.480Z",
-    "status": "offline",
+    "status": "online",
     "skillHighlights": {
       "magic": {
         "rank": 98,
